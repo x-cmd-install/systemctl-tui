@@ -47,12 +47,12 @@ Total: **9,257** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 0 | 1 | 0 | 1 | 2 | 2 |
-| 90d | 2026-09-09 | 0 | 2 | 0 | 1 | 2 | 3 |
-| last180d | 2026-06-11 | 7 | 38 | 0 | 5 | 3 | 84 |
-| 360d | 2025-12-13 | 11 | 50 | 0 | 9 | 3 | 129 |
-| last720d | 2024-12-18 | 14 | 57 | 0 | 25 | 7 | 211 |
+| 30d | 2026-11-09 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-10 | 0 | 1 | 0 | 1 | 2 | 2 |
+| 90d | 2026-09-10 | 0 | 2 | 0 | 1 | 2 | 3 |
+| last180d | 2026-06-12 | 7 | 38 | 0 | 5 | 3 | 84 |
+| 360d | 2025-12-14 | 11 | 50 | 0 | 9 | 3 | 129 |
+| last720d | 2024-12-19 | 14 | 57 | 0 | 25 | 7 | 211 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:43:49Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T10:58:53Z._
