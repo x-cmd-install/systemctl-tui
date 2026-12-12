@@ -37,7 +37,7 @@ Total: **9,257** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,124 · **Forks**: 60 · **Open issues**: 50 · **Contributors**: 12
+- **Stars**: 2,126 · **Forks**: 60 · **Open issues**: 50 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **9,257** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 1 | 0 | 1 | 2 | 2 |
-| 90d | 2026-09-12 | 0 | 2 | 0 | 1 | 2 | 3 |
-| last180d | 2026-06-14 | 7 | 37 | 0 | 5 | 3 | 84 |
-| 360d | 2025-12-16 | 11 | 50 | 0 | 9 | 3 | 129 |
-| last720d | 2024-12-21 | 14 | 57 | 0 | 25 | 7 | 211 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 0 | 1 | 0 | 1 | 2 | 2 |
+| 90d | 2026-09-13 | 0 | 2 | 0 | 1 | 2 | 3 |
+| last180d | 2026-06-15 | 7 | 37 | 0 | 5 | 3 | 84 |
+| 360d | 2025-12-17 | 11 | 50 | 0 | 9 | 3 | 129 |
+| last720d | 2024-12-22 | 14 | 57 | 0 | 25 | 7 | 211 |
 
 ## Release assets
 
@@ -63,6 +63,15 @@ Total: **9,257** lines of code across **36** files in the top 5 languages.
 | [systemctl-tui_0.8.0-1_amd64.deb](https://github.com/rgwood/systemctl-tui/releases/download/v0.8.0/systemctl-tui_0.8.0-1_amd64.deb) | 1.4 MiB | `runtime/deb/amd64` |
 | [systemctl-tui_0.8.0-1_arm64.deb](https://github.com/rgwood/systemctl-tui/releases/download/v0.8.0/systemctl-tui_0.8.0-1_arm64.deb) | 1.4 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/systemctl-tui). **6** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.8.0` | ✅ latest |
+| Nix unstable | `0.8.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `systemctl-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -72,4 +81,4 @@ Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:46:59Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:34:40Z._
