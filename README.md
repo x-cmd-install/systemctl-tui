@@ -14,11 +14,11 @@ x install systemctl-tui
 
 ## Code insight
 
-Total: **9,257** lines of code across **36** files in the top 5 languages.
+Total: **9,332** lines of code across **36** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,081 | 232 | 886 | 20 |
+| Rust | 8,156 | 240 | 891 | 20 |
 | Python | 1,051 | 106 | 207 | 3 |
 | Toml | 109 | 11 | 9 | 6 |
 | Sh | 16 | 6 | 6 | 1 |
@@ -32,7 +32,7 @@ Total: **9,257** lines of code across **36** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.8.0` (2026-07-27)
-- **Last commit**: 2026-11-11
+- **Last commit**: 2026-12-15
 - **Assets in release**: 4
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **9,257** lines of code across **36** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 68 · **Open PRs**: 0 · **Closed issues**: 43 · **Open issues**: 8 · **Commits**: 401
+- **Releases**: 24 · **Merged PRs**: 69 · **Open PRs**: 0 · **Closed issues**: 44 · **Open issues**: 7 · **Commits**: 402
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-15 | 0 | 1 | 0 | 1 | 3 | 2 |
-| 90d | 2026-09-15 | 0 | 2 | 0 | 1 | 3 | 3 |
-| last180d | 2026-06-17 | 7 | 37 | 0 | 5 | 4 | 84 |
-| 360d | 2025-12-19 | 11 | 50 | 0 | 9 | 4 | 127 |
-| last720d | 2024-12-24 | 14 | 57 | 0 | 25 | 8 | 211 |
+| 30d | 2026-11-15 | 0 | 1 | 0 | 1 | 1 | 1 |
+| last60d | 2026-10-16 | 0 | 2 | 0 | 2 | 2 | 3 |
+| 90d | 2026-09-16 | 0 | 3 | 0 | 2 | 2 | 4 |
+| last180d | 2026-06-18 | 7 | 38 | 0 | 6 | 3 | 85 |
+| 360d | 2025-12-20 | 11 | 51 | 0 | 10 | 3 | 128 |
+| last720d | 2024-12-25 | 14 | 58 | 0 | 26 | 7 | 212 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:43:34Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:20:04Z._
