@@ -47,12 +47,12 @@ x install systemctl-tui
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 4 | 0 | 2 | 0 | 8 |
-| last60d | 2026-10-21 | 3 | 5 | 0 | 3 | 0 | 10 |
-| 90d | 2026-09-21 | 3 | 6 | 0 | 4 | 0 | 11 |
-| last180d | 2026-06-23 | 10 | 41 | 0 | 8 | 1 | 92 |
-| 360d | 2025-12-25 | 14 | 54 | 0 | 12 | 1 | 128 |
-| last720d | 2024-12-30 | 17 | 61 | 0 | 28 | 5 | 219 |
+| 30d | 2026-11-21 | 3 | 4 | 0 | 2 | 0 | 8 |
+| last60d | 2026-10-22 | 3 | 5 | 0 | 3 | 0 | 10 |
+| 90d | 2026-09-22 | 3 | 6 | 0 | 4 | 0 | 11 |
+| last180d | 2026-06-24 | 10 | 41 | 0 | 8 | 1 | 92 |
+| 360d | 2025-12-26 | 14 | 54 | 0 | 12 | 1 | 128 |
+| last720d | 2024-12-31 | 17 | 61 | 0 | 28 | 5 | 219 |
 
 ## Release 资产
 
@@ -63,6 +63,15 @@ x install systemctl-tui
 | [systemctl-tui_0.9.2-1_amd64.deb](https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui_0.9.2-1_amd64.deb) | 1.5 MiB | `runtime/deb/amd64` |
 | [systemctl-tui_0.9.2-1_arm64.deb](https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui_0.9.2-1_arm64.deb) | 1.4 MiB | `runtime/deb/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/systemctl-tui) 上共有 **19** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**15** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.9.2` | ✅ latest |
+| Nix unstable | `0.9.2` | ✅ latest |
+
 ## 改进这些数据
 
 systemctl-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `systemctl-tui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -72,4 +81,4 @@ systemctl-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T04:40:23Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:09:00Z._
