@@ -9,6 +9,56 @@
     - dawkins.chris.dev@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_25_05
+  srcname: systemctl-tui
+  visiblename: systemctl-tui
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: Simple TUI for interacting with systemd services and their logs
+  maintainers:
+    - dawkins.chris.dev@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: systemctl-tui
+  visiblename: systemctl-tui
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: Simple TUI for interacting with systemd services and their logs
+  maintainers:
+    - dawkins.chris.dev@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_05
+  srcname: systemctl-tui
+  visiblename: systemctl-tui
+  version: 0.5.2
+  origversion: null
+  status: outdated
+  summary: Simple TUI for interacting with systemd services and their logs
+  maintainers:
+    - dawkins.chris.dev@gmail.com
+  licenses:
+    - MIT
+- repo: liguros_stable
+  srcname: sys-apps/systemctl-tui
+  visiblename: sys-apps/systemctl-tui
+  version: 0.4.0
+  origversion: null
+  status: outdated
+  summary: A simple TUI for interacting with systemd services and their logs
+  maintainers:
+    - mgorny@gentoo.org
+  licenses:
+    - MIT
+    - Apache-2.0
+    - Boost-1.0
+    - MPL-2.0
+    - Unicode-DFS-2016
+  categories:
+    - sys-apps
 - repo: alt_p11
   srcname: systemctl-tui
   binnames:
@@ -86,23 +136,6 @@
     - Unicode-DFS-2016
   categories:
     - sys-apps
-- repo: liguros_stable
-  srcname: sys-apps/systemctl-tui
-  visiblename: sys-apps/systemctl-tui
-  version: 0.4.0
-  origversion: null
-  status: outdated
-  summary: A simple TUI for interacting with systemd services and their logs
-  maintainers:
-    - mgorny@gentoo.org
-  licenses:
-    - MIT
-    - Apache-2.0
-    - Boost-1.0
-    - MPL-2.0
-    - Unicode-DFS-2016
-  categories:
-    - sys-apps
 - repo: liguros_develop
   srcname: sys-apps/systemctl-tui
   visiblename: sys-apps/systemctl-tui
@@ -136,9 +169,9 @@
   srcname: systemctl-tui
   binname: systemctl-tui
   visiblename: systemctl-tui
-  version: 0.8.0
-  origversion: 0.8.0-1
-  status: outdated
+  version: 0.9.2
+  origversion: 0.9.2-1
+  status: newest
   summary: A fast, simple TUI for interacting with systemd services and their logs
   licenses:
     - MIT
@@ -160,39 +193,6 @@
   origversion: null
   status: outdated
   summary: A simple TUI for interacting with systemd services and their logs
-  maintainers:
-    - dawkins.chris.dev@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: systemctl-tui
-  visiblename: systemctl-tui
-  version: 0.4.0
-  origversion: null
-  status: outdated
-  summary: Simple TUI for interacting with systemd services and their logs
-  maintainers:
-    - dawkins.chris.dev@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: systemctl-tui
-  visiblename: systemctl-tui
-  version: 0.4.0
-  origversion: null
-  status: outdated
-  summary: Simple TUI for interacting with systemd services and their logs
-  maintainers:
-    - dawkins.chris.dev@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
-  srcname: systemctl-tui
-  visiblename: systemctl-tui
-  version: 0.5.2
-  origversion: null
-  status: outdated
-  summary: Simple TUI for interacting with systemd services and their logs
   maintainers:
     - dawkins.chris.dev@gmail.com
   licenses:
