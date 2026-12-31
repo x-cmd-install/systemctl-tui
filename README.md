@@ -37,7 +37,7 @@ Total: **9,657** lines of code across **36** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,145 · **Forks**: 61 · **Open issues**: 51 · **Contributors**: 12
+- **Stars**: 2,147 · **Forks**: 61 · **Open issues**: 51 · **Contributors**: 12
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **9,657** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 4 | 0 | 1 | 0 | 8 |
-| last60d | 2026-10-31 | 3 | 5 | 0 | 2 | 0 | 9 |
-| 90d | 2026-10-01 | 3 | 6 | 0 | 4 | 0 | 10 |
-| last180d | 2026-07-03 | 10 | 41 | 0 | 8 | 1 | 92 |
-| 360d | 2026-01-04 | 14 | 52 | 0 | 12 | 1 | 123 |
-| last720d | 2025-01-09 | 17 | 61 | 0 | 28 | 5 | 219 |
+| 30d | 2026-12-01 | 3 | 4 | 0 | 1 | 0 | 8 |
+| last60d | 2026-11-01 | 3 | 4 | 0 | 2 | 0 | 9 |
+| 90d | 2026-10-02 | 3 | 6 | 0 | 4 | 0 | 10 |
+| last180d | 2026-07-04 | 10 | 41 | 0 | 8 | 1 | 92 |
+| 360d | 2026-01-05 | 14 | 52 | 0 | 12 | 1 | 123 |
+| last720d | 2025-01-10 | 17 | 61 | 0 | 28 | 5 | 219 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:55:46Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:57:08Z._
