@@ -47,12 +47,12 @@ Total: **9,657** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 4 | 0 | 1 | 0 | 8 |
-| last60d | 2026-11-01 | 3 | 4 | 0 | 2 | 0 | 9 |
-| 90d | 2026-10-02 | 3 | 6 | 0 | 4 | 0 | 10 |
-| last180d | 2026-07-04 | 10 | 41 | 0 | 8 | 1 | 92 |
-| 360d | 2026-01-05 | 14 | 52 | 0 | 12 | 1 | 123 |
-| last720d | 2025-01-10 | 17 | 61 | 0 | 28 | 5 | 219 |
+| 30d | 2026-12-02 | 3 | 4 | 0 | 1 | 0 | 8 |
+| last60d | 2026-11-02 | 3 | 4 | 0 | 2 | 0 | 9 |
+| 90d | 2026-10-03 | 3 | 5 | 0 | 4 | 0 | 10 |
+| last180d | 2026-07-05 | 10 | 41 | 0 | 8 | 1 | 92 |
+| 360d | 2026-01-06 | 14 | 52 | 0 | 12 | 1 | 123 |
+| last720d | 2025-01-11 | 17 | 61 | 0 | 28 | 5 | 219 |
 
 ## Release assets
 
@@ -63,6 +63,15 @@ Total: **9,657** lines of code across **36** files in the top 5 languages.
 | [systemctl-tui_0.9.2-1_amd64.deb](https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui_0.9.2-1_amd64.deb) | 1.5 MiB | `runtime/deb/amd64` |
 | [systemctl-tui_0.9.2-1_arm64.deb](https://github.com/rgwood/systemctl-tui/releases/download/v0.9.2/systemctl-tui_0.9.2-1_arm64.deb) | 1.4 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/systemctl-tui). **4** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.9.2` | ✅ latest |
+| Nix unstable | `0.9.2` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `systemctl-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -72,4 +81,4 @@ Install metadata for systemctl-tui lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:57:08Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:24:37Z._
